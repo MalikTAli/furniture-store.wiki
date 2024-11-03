@@ -15,7 +15,35 @@ general overview about project and technologies and the API structure.
 ![ICONS](https://github.com/MalikTAli/furniture-store/blob/main/wikiimages%20(2)/maxresdefault.jpg)
 
 
-* ### **API Structure**
+* ### **API Structure:**
+  | API name | method | comment |
+  | ---| --- | --- |
+  | [Register_new_user]()  | POST | to add new user  |
+  | [Verify Email]() | POST | verify user email when signup |
+  | [Login]() | POST | user sign in |
+  | [Get user]() | GET |  return user |
+  | [Update user]() | PUT | update user info(phone number)  |
+  | [Create car]() | POST |  add new car to platform |
+  | [Get all available cars]() | GET  |  return all available cars |
+  | [Get a car by its ID]() | GET |  return a single car |
+  | [Update a car]() |  PUT | update rent car price |
+  | [Delete a car]() | DELETE |  delete a specific car |
+  | [Create a Rental]() | POST  |  add car to rental table  |
+  | [Fetch Rentals by User]() | GET  | return what user rent |
+  | [Update Rental Status]() | PATCH |  update rental status  |
+  | [Make review]() | POST |  add feedback about rental |
+  | [Add location]() | POST  | admin add new location to rent from it |
+  | [Get locations]() | GET  | return a specific location  |
+  | [Get all reviews]() | GET |  return all review from users |
+  | [Get all renter]() |  GET | return all rentals from rental table |
+  
+
+* ### **Architecture:**
+  this project looks like **MVC** Architecture were: 
+  * **routers.js** files represent the **view** 
+  * **controller.js** files represent the **controller**
+  * **model.js** files represent the **model**
+   
   
 
       
