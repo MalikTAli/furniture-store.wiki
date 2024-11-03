@@ -23,7 +23,7 @@ general overview about project and technologies and the API structure.
   | [Login](https://github.com/MalikTAli/furniture-store/wiki/Login) | POST | user sign in |
   | [Get user](https://github.com/MalikTAli/furniture-store/wiki/Get-user) | GET |  return user |
   | [Update user](https://github.com/MalikTAli/furniture-store/wiki/Update-user) | PUT | update user info(phone number)  |
-  | [Create car]() | POST |  add new car to platform |
+  | [Create car](https://github.com/MalikTAli/furniture-store/wiki/Create-car) | POST |  add new car to platform |
   | [Get all available cars]() | GET  |  return all available cars |
   | [Get a car by its ID]() | GET |  return a single car |
   | [Update a car]() |  PUT | update rent car price |
