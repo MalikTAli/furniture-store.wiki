@@ -19,7 +19,7 @@ general overview about project and technologies and the API structure.
   | API name | method | comment |
   | ---| --- | --- |
   | [Register_new_user](https://github.com/MalikTAli/furniture-store/wiki/Register_new_user)  | POST | to add new user  |
-  | [Verify Email]() | POST | verify user email when signup |
+  | [Verify Email](https://github.com/MalikTAli/furniture-store/wiki/Verify-Email) | POST | verify user email when signup |
   | [Login]() | POST | user sign in |
   | [Get user]() | GET |  return user |
   | [Update user]() | PUT | update user info(phone number)  |
