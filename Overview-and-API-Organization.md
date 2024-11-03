@@ -26,7 +26,7 @@ general overview about project and technologies and the API structure.
   | [Create car](https://github.com/MalikTAli/furniture-store/wiki/Create-car) | POST |  add new car to platform |
   | [Get all available cars](https://github.com/MalikTAli/furniture-store/wiki/Get-all-available-cars) | GET  |  return all available cars |
   | [Get a car by its ID](https://github.com/MalikTAli/furniture-store/wiki/Get-a-car-by-its-ID) | GET |  return a single car |
-  | [Update a car]() |  PUT | update rent car price |
+  | [Update a car](https://github.com/MalikTAli/furniture-store/wiki/Update-a-car) |  PUT | update rent car price |
   | [Delete a car]() | DELETE |  delete a specific car |
   | [Create a Rental]() | POST  |  add car to rental table  |
   | [Fetch Rentals by User]() | GET  | return what user rent |
