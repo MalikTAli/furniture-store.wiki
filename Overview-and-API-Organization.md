@@ -12,7 +12,7 @@ general overview about project and technologies and the API structure.
   use [**mysql.db**](https://www.w3schools.com/mysql/default.asp) to store and retrieve data and additionally we make a simple UI 
   frontend design using [**flutter**](https://docs.flutter.dev/?ref=itsfoss.com&gad_source=1&gclid=Cj0KCQjwvpy5BhDTARIsAHSilymKzUGYqhZgYas0NjtpBbeoiYgPSsRoFsBYg3gzrnvahFrikB7qjYIaAgZBEALw_wcB&gclsrc=aw.ds) framework.
 
-![ICONS](https://github.com/MalikTAli/furniture-store/blob/main/wikiimages%20(2)/maxresdefault.jpg)
+![ICONS](https://github.com/MalikTAli/furniture-store/blob/contact-page/wikiimages%20(2)/maxresdefault.jpg)
 
 
 * ### **API Structure:**
